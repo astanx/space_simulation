@@ -13,8 +13,6 @@
 #define STBI_ONLY_TIFF
 #include "external/stb_image.h"
 
-#include <iostream>
-
 // Constructor and Destructor
 Texture::Texture(const std::string &fileName, GLenum target)
 {

@@ -15,7 +15,6 @@
 
 #include "resources/threadPool/threadPool.h"
 
-#include <iostream>
 #include <cmath>
 
 // Private functions

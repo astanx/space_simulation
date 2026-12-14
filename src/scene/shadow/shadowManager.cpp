@@ -13,8 +13,6 @@
 
 #include <glm/gtc/matrix_transform.hpp>
 
-#include <iostream>
-
 // Public functions
 void ShadowManager::initDirUBO()
 {

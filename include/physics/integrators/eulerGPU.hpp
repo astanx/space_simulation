@@ -17,7 +17,6 @@
 #else
 #include <CL/cl.h>
 #endif
-#include <iostream>
 
 // Private functions
 template <typename Real>

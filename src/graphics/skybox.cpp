@@ -35,8 +35,6 @@
 #include "external/tinyexr.h"
 #include "external/stb_image.h"
 
-#include <iostream>
-
 // Private functions
 void Skybox::allocateCubemapFaces(GLint internalFormat, GLenum format, GLenum type)
 {

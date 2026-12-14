@@ -16,8 +16,6 @@
 
 #include "camera/camera.h"
 
-#include <iostream>
-
 // Private functions
 void RenderQueueBuilder::buildEntity(const Entity &entity, const RenderDatabaseView &database, LODManager &lod, Frustum *frustum, FrameContext ctx, float fov)
 {

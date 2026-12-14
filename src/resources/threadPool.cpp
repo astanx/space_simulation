@@ -4,8 +4,6 @@
 
 #include "debug/logger.h"
 
-#include <iostream>
-
 // Constructor/Destructor
 ThreadPool::ThreadPool(size_t threads)
 {

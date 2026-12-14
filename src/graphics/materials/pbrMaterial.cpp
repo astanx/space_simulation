@@ -7,8 +7,6 @@
 
 #include "physics/structs/materialProperties.h"
 
-#include <iostream>
-
 // Constructor and Destructor
 PBRMaterial::PBRMaterial(Texture *albedoMap, Texture *normalMap, Texture *aoMap,
                          Texture *metallicMap, Texture *roughnessMap, Texture *nightMap,

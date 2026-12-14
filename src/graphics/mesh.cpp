@@ -13,8 +13,6 @@
 
 #include <glm/gtc/matrix_transform.hpp>
 
-#include <iostream>
-
 // Private functions
 void Mesh::bindInstanceAttributes(const Buffer &vbo, size_t size, size_t offset) const
 {

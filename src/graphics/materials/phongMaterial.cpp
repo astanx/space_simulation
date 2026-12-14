@@ -7,8 +7,6 @@
 
 #include "physics/structs/materialProperties.h"
 
-#include <iostream>
-
 // Constructor and Destructor
 PhongMaterial::PhongMaterial(
     glm::vec3 ambient, glm::vec3 diffuse, glm::vec3 specular,

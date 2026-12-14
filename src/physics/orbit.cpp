@@ -12,8 +12,6 @@
 #include "graphics/vertex.h"
 #include "graphics/mesh.h"
 
-#include <iostream>
-
 // Constructor / Destructor
 Orbit::Orbit(Object *centralBody, const KeplerElements<double> &keplerElements) : keplerElements(keplerElements)
 {

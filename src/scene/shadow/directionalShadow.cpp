@@ -7,8 +7,6 @@
 
 #include "graphics/shader.h"
 
-#include <iostream>
-
 // Private functions
 void DirectionalShadow::init()
 {

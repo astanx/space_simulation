@@ -7,7 +7,6 @@
 #include "maths/momentsMaths.h"
 
 #include <cmath>
-#include <iostream>
 
 // Constructor
 Object::Object(double mass, Radii radii, TidalParameters tidalParameters, GravityField gravityField, glm::dvec3 position, glm::dvec3 velocity) : inertiaProperties(mass, radii, gravityField), tidalParameters(tidalParameters)

@@ -21,7 +21,6 @@
 #include "graphics/state/scopedViewport.h"
 #include "graphics/state/scopedDepthTest.h"
 
-#include <iostream>
 // Private functions
 void ReflectanceAcceptor::initRadianceTexture()
 {

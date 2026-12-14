@@ -90,6 +90,7 @@ void PostProcess::initBloom(float width, float height)
 
 void PostProcess::initMip(unsigned int chainLength, float width, float height)
 {
+  this->mipChain.clear();
   this->mipFBO = std::make_unique<Framebuffer>();
 
   glm::vec2 mipSize = glm::vec2(width, height);

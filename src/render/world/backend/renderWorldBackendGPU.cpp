@@ -17,8 +17,6 @@
 
 #include "scene/light/pointLight.h"
 
-#include <iostream>
-
 // Private functions
 void RenderWorldBackendGPU::initSpecialModel(RenderQueue &queue, InstanceManager &manager, const RenderDatabaseView &database, const Entity entity)
 {

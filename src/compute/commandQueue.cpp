@@ -7,7 +7,6 @@
 #else
 #include <CL/cl_gl.h>
 #endif
-#include <iostream>
 
 // Constructor / Destructor
 CommandQueue::CommandQueue(cl_context context, cl_device_id device)

@@ -9,7 +9,6 @@
 
 #include "render/trail/trailManager.h"
 
-#include <iostream>
 #include <memory>
 
 class Updatable;

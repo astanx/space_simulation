@@ -38,8 +38,6 @@
 #include "resources/manager/resourceManager.h"
 #include "resources/resources.h"
 
-#include <iostream>
-
 // Private functions
 void Renderer::renderObjectsQueue(std::vector<RenderBatch> &batches, Scene &scene, Shader &shader, Buffer *instanceVBO)
 {

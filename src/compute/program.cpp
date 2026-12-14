@@ -6,7 +6,6 @@
 
 #include <fstream>
 #include <sstream>
-#include <iostream>
 
 // Private functions
 std::string Program::loadProgramSrc(const std::filesystem::path &filePath, std::vector<std::filesystem::path> includes)
@@ -32,7 +31,6 @@ std::string Program::loadProgramSrc(const std::filesystem::path &filePath, std::
 
         bool found = false;
         for (const auto &includeDir : includes)
-
           if (std::filesystem::exists(includeDir / includePath))
           {
             src += this->loadProgramSrc(includeDir / includePath, includes);

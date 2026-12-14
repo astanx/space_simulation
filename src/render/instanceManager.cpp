@@ -34,6 +34,7 @@ void InstanceManager::init(size_t totalObjects)
 
 void InstanceManager::initGPU(cl_context ctx)
 {
+  
   this->fullInstancesBuffer.init(ctx, CL_MEM_READ_WRITE, this->fullInstancesVBO->getId());
   this->pointInstancesBuffer.init(ctx, CL_MEM_READ_WRITE, this->pointInstancesVBO->getId());
   this->impostorInstancesBuffer.init(ctx, CL_MEM_READ_WRITE, this->impostorInstancesVBO->getId());

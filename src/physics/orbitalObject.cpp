@@ -2,8 +2,6 @@
 
 #include "maths/orbitalMaths.h"
 
-#include <iostream>
-
 // Constructor
 OrbitalObject::OrbitalObject(Object *centralBody, double mu, Radii radii, const KeplerElements<double> &keplerElements, TidalParameters tidalParameters, GravityField gravityField) : Object(mu / G, radii, tidalParameters, gravityField), orbit(centralBody, keplerElements)
 {

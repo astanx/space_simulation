@@ -4,8 +4,6 @@
 
 #include "physics/structs/radii.h"
 
-#include <iostream>
-
 class AsteroidShape : public Primitive
 {
 private:

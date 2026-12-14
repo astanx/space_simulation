@@ -9,8 +9,6 @@
 #include "graphics/layouts/vertexLayouts.h"
 #include "graphics/mesh.h"
 
-#include <iostream>
-
 // Constructor / Destructor
 TrailManager::TrailManager() = default;
 TrailManager::~TrailManager() = default;

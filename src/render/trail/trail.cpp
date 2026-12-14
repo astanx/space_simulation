@@ -6,7 +6,6 @@
 
 #include "graphics/mesh.h"
 
-#include <iostream>
 #include <chrono>
 
 // Constructor / Destructor

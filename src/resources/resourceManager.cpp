@@ -14,8 +14,6 @@
 
 #include "physics/structs/materialProperties.h"
 
-#include <iostream>
-
 // Loaders
 Kernel &ResourceManager::LoadKernel(const std::string &storeName, const std::string &kernelName, cl_program program)
 {

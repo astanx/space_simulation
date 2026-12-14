@@ -9,8 +9,6 @@
 
 #include <glm/gtc/matrix_transform.hpp>
 
-#include <iostream>
-
 // Private functions
 void PointShadow::init()
 {

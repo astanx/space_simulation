@@ -17,7 +17,6 @@
 
 #include "debug/validators/energyValidator.h"
 
-#include <iostream>
 #include <filesystem>
 
 // Private functions
@@ -218,6 +217,7 @@ Application::Application(const AppConfig &config) : cfg(config),
   this->renderCtx.settings.useHDR = true;
   this->renderCtx.settings.exposure = 5e-4;
   this->renderCtx.settings.bloomPower = 0.5;
+  this->renderCtx.settings.clearColor = glm::vec4(0.f, 0.f,0.f,1.f);
 
   this->isTextShown = true;
 
@@ -263,6 +263,7 @@ void Application::update()
     glfwPollEvents();
 
     this->input.update(this->window->get());
+    this->renderCtx.frameCtx = this->window->getFrameContext();
 
     this->processInput();
   }
@@ -277,8 +278,9 @@ void Application::render()
 
   if (this->isTextShown)
   {
-    int height = this->window->getHeight();
-    int width = this->window->getWidth();
+    int height = this->renderCtx.frameCtx.height;
+    int width = this->renderCtx.frameCtx.width;
+
     this->renderer.renderText("FPS: " + std::to_string(this->timeManager.getFPS()),
                               25.f, height - 100.f, .5f, glm::vec3(0.5, 0.8f, 0.2f));
     this->renderer.renderText("Time scale: " + std::to_string(int(this->cfg.timeCfg.timestep)) + " seconds per real second",

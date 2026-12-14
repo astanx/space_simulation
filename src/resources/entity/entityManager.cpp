@@ -2,8 +2,6 @@
 
 #include "debug/logger.h"
 
-#include <iostream>
-
 // Public functions
 const Entity EntityManager::create()
 {

@@ -9,8 +9,6 @@
 
 #include "physics/integrators/force/directForceModel.h"
 
-#include <iostream>
-
 // Constructor
 template <typename Real>
 PhysicsBackendCPU<Real>::PhysicsBackendCPU(const PhysicsConfig &cfg, IntegratorDatabase<Real> &database, ThreadPool &threadPool) : database(database)
