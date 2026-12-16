@@ -130,7 +130,7 @@ void Logger::logCLError(const std::string &category, const std::string &msg, con
   log(LogLevel::CLError, category, msg, errorCode);
 }
 
-void Logger::logFatal(const std::string &category, const std::string &msg)
+[[noreturn]] void Logger::logFatal(const std::string &category, const std::string &msg)
 {
   log(LogLevel::Fatal, category, msg);
 }

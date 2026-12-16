@@ -52,6 +52,6 @@ public:
   static void logWarning(const std::string &category, const std::string &msg);
   static void logError(const std::string &category, const std::string &msg);
   static void logCLError(const std::string &category, const std::string &msg, const int errorCode);
-  static void logFatal(const std::string &category, const std::string &msg);
+  [[noreturn]] static void logFatal(const std::string &category, const std::string &msg);
   static bool checkGLError(const std::string &category, const std::string &msg);
 };
